@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
-  "updated": "2026-11-02",
+  "updated": "2026-12-07",
   "data": [
     {
       "month": "1月",
-      "theme": "[SOON] 冰瀑·雪景·温泉徒步",
+      "theme": "[NEXT] 冰瀑·雪景·温泉徒步",
       "routes": [
         {
           "name": "龙庆峡冰灯节",
@@ -76,7 +76,7 @@
     },
     {
       "month": "3月",
-      "theme": "[ARCHIVE] 山桃花·轻徒步·春日唤醒",
+      "theme": "[SOON] 山桃花·轻徒步·春日唤醒",
       "routes": [
         {
           "name": "居庸关花海列车",
@@ -374,7 +374,7 @@
     },
     {
       "month": "11月",
-      "theme": "[CURRENT] 银杏·初雪·温泉",
+      "theme": "[ARCHIVE] 银杏·初雪·温泉",
       "routes": [
         {
           "name": "故宫银杏+角楼",
@@ -410,7 +410,7 @@
     },
     {
       "month": "12月",
-      "theme": "[NEXT] 跨年·冰雪·滑雪",
+      "theme": "[CURRENT] 跨年·冰雪·滑雪",
       "routes": [
         {
           "name": "崇礼跨年滑雪",

@@ -1,41 +1,41 @@
 {
-  "version": "2026.11.30",
-  "updated": "2026-11-30",
+  "version": "2026.12.07",
+  "updated": "2026-12-07",
   "data": [
     {
-      "id": "hot4900",
-      "title": "Worker's Weekend Vlog topic rising",
-      "from": "xiaohongshu",
-      "angle": "Film office-to-outdoors contrast: first 3s cubicle, then mountains/grassland/beach",
-      "icon": "?"
-    },
-    {
-      "id": "hot4901",
+      "id": "hot5000",
       "title": "Reverse Tourism avoiding crowds",
       "from": "douyin",
       "angle": "Create 'Don't go to XX, try these N hidden spots near Beijing' series",
       "icon": "?"
     },
     {
-      "id": "hot4902",
-      "title": "Early Autumn Hiking topic rising",
-      "from": "xiaohongshu",
-      "angle": "Create 'Beijing autumn N hiking routes' photo collection, each route as separate detailed post",
-      "icon": "?"
-    },
-    {
-      "id": "hot4903",
-      "title": "Red Leaves Season preheating",
-      "from": "douyin+xiaohongshu",
-      "angle": "Post teaser 2 weeks early: 'Expected peak on X date', build anticipation",
-      "icon": "?"
-    },
-    {
-      "id": "hot4904",
+      "id": "hot5001",
       "title": "Ice & Snow Season heating up",
       "from": "douyin",
       "angle": "Create 'N ice & snow routes near Beijing' collection: icefall + ski + hot spring combo",
       "icon": "??"
+    },
+    {
+      "id": "hot5002",
+      "title": "Healing Vlog BGM going viral",
+      "from": "douyin",
+      "angle": "BGM remix: edit past hiking/camping/group footage with trending BGM",
+      "icon": "?"
+    },
+    {
+      "id": "hot5003",
+      "title": "Budget Travel topic hot",
+      "from": "xiaohongshu",
+      "angle": "Create 'Only XX yuan per person, Beijing day trip' series highlighting value",
+      "icon": "?"
+    },
+    {
+      "id": "hot5004",
+      "title": "Weekend Escape topic trending",
+      "from": "douyin+xiaohongshu",
+      "angle": "Create 'Beijing departure X hours, N weekend getaways' series, rotate different routes weekly",
+      "icon": "?"
     }
   ]
 }
